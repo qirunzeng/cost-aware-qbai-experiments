@@ -1,0 +1,32 @@
+{
+  "primary": {
+    "profile": "separation",
+    "k": 131072,
+    "law": "balance1.5",
+    "price": 7.740441680594429,
+    "gain": 4.576433738478673
+  },
+  "confirmed_settings": [
+    {
+      "profile": "separation",
+      "k": 131072,
+      "law": "balance1.5",
+      "price": 7.740441680594429,
+      "gain": 4.576433738478673
+    },
+    {
+      "profile": "separation",
+      "k": 262144,
+      "law": "balance1.5",
+      "price": 9.072260695601877,
+      "gain": 4.438303278574657
+    },
+    {
+      "profile": "separation",
+      "k": 65536,
+      "law": "balance1.5",
+      "price": 6.249828090969149,
+      "gain": 3.4391960018869607
+    }
+  ]
+}

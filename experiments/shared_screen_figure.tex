@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+\definecolor{qbaiBlue}{RGB}{31,119,180}
+\definecolor{qbaiPurple}{RGB}{148,103,189}
+\definecolor{qbaiOrange}{RGB}{222,105,0}
+\begin{axis}[width=.74\linewidth,height=3.7cm,scale only axis,
+  xmode=log,log basis x=2,ymode=log,unbounded coords=jump,
+  xtick={65536,131072,262144},xlabel={Number of arms \(K\)},ylabel={Modeled cost (millions)},
+  ytick={125,250,500,1000,2000,4000,8000},yticklabels={125,250,500,1000,2000,4000,8000},
+  tick label style={font=\scriptsize},label style={font=\footnotesize},
+  legend style={font=\scriptsize,draw=none,at={(.5,-.3)},anchor=north},legend columns=3]
+\addplot[qbaiBlue,thick,mark=triangle*,error bars/.cd,y dir=both,y explicit] coordinates {(65536,993.66857) += (0,1.3361711) -= (0,1.1398783) (131072,2092.7272) += (0,0.088761549) -= (0,0.088537406) (262144,4321.1797) += (0,0.16424126) -= (0,0.16376782)};
+\addlegendentry{Weak}
+\addplot[qbaiPurple,thick,mark=diamond*,error bars/.cd,y dir=both,y explicit] coordinates {(65536,1493.2042) += (0,0) -= (0,0) (131072,3139.2773) += (0,0) -= (0,0) (262144,6482.1154) += (0,0) -= (0,0)};
+\addlegendentry{Strong}
+\addplot[densely dashed,qbaiOrange,thick,mark=*,error bars/.cd,y dir=both,y explicit] coordinates {(65536,240.92552) += (0,24.420408) -= (0,20.577125) (131072,454.36621) += (0,3.0879247) -= (0,3.1929308) (262144,955.26885) += (0,7.3441812) -= (0,7.4022365)};
+\addlegendentry{Fusion}
+\end{axis}
+\end{tikzpicture}
